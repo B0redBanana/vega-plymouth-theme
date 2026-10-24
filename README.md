@@ -66,7 +66,7 @@ cd vega-plymouth-theme
 2. Copy the desired theme into the Plymouth folder
 
 ```bash
-sudo cp -r vega-small /usr/share/plymouth/themes/
+sudo cp -r vega/vega-small /usr/share/plymouth/themes/
 ```
 
 3. Set the theme as your default:
