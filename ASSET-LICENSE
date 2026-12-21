@@ -1,0 +1,33 @@
+Copyright (C) 2026 Florian2406 (GitHub: https://github.com/Florian2406)
+
+This license covers only `preview/logo.gif` and the
+`vega/*/startup-animation-*.png` files (the "Artwork").
+The Artwork is NOT licensed under the GNU General Public License.
+All rights reserved, except as stated below.
+
+The other images in `vega/` are not part of the Artwork.
+They come from Plymouth's spinner theme
+(https://www.freedesktop.org/wiki/Software/Plymouth/) and are
+licensed under GPL-2.0-or-later by their respective authors.
+
+You may:
+
+- Use the Artwork on your own devices as part of this theme,
+  including with your own private changes to the theme's code
+  or settings.
+- Share unmodified copies of the complete, original theme,
+  including this notice.
+
+Without prior written permission from the copyright holder,
+you may not:
+
+- Include the Artwork in a modified version of the theme that
+  you share with others.
+- Use or redistribute the Artwork separately from this theme.
+- Modify the Artwork or create derivative works from it.
+- Relicense the Artwork.
+
+The theme's code and configuration files are licensed under
+GPL-3.0 (see LICENSE). You may modify and share them under
+those terms, but if you share a modified version, replace the
+Artwork with your own or with art you have permission to use.
