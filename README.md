@@ -1,15 +1,22 @@
 <h1 align="center">VEGA Plymouth Theme</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Maintained%3F-Yes-green?style=for-the-badge">
-  <img src="https://img.shields.io/github/issues/B0redBanana/vega-plymouth-theme?color=violet&style=for-the-badge">
+<img src="preview/logo.gif" width="240" alt="preview gif">
 </p>
 
 <p align="center">
-A simple Plymouth boot splash theme featuring <a href="https://steamcommunity.com/groups/VEGA-Gaming-Group">VEGA's</a> logo. <br>
+  <img src="https://img.shields.io/badge/Maintained%3F-Yes-green?style=for-the-badge" alt="Maintained">
+  <img src="https://img.shields.io/github/issues/B0redBanana/vega-plymouth-theme?color=violet&style=for-the-badge" alt="Issues">
+<img src="https://img.shields.io/github/license/B0redBanana/vega-plymouth-theme?style=for-the-badge" alt="License">
+<img src="https://img.shields.io/github/stars/B0redBanana/vega-plymouth-theme?style=for-the-badge" alt="Stars"><br>
+<a href="https://steamcommunity.com/groups/VEGA-Gaming-Group">
+  <img src="https://img.shields.io/badge/Steam-VEGA-1b2838?style=for-the-badge&logo=steam" alt="VEGA Steam group">
+</a>
+</p>
 
-<img src="preview/logo.gif" width="240" alt="preview gif">
-
+<p align="center">
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#manual-installation">Manual Installation</a>
 </p>
 
 ## What is Plymouth?
@@ -24,93 +31,56 @@ To use the theme, you need to have Plymouth installed and configured on your sys
 
 - [Ubuntu Wiki: Plymouth](https://wiki.ubuntu.com/Plymouth)
 
-## Download
 
-Download manually [here](https://github.com/B0redBanana/vega-plymouth-theme/archive/refs/heads/main.zip) and extract the archive.
 
-or clone using:
+## Quick Start
 
 ```bash
 git clone https://github.com/B0redBanana/vega-plymouth-theme.git
-```
-
-## Installation
-
-### Using the Installation Script
-
-1. Navigate to the downloaded directory:
-   
-   ```bash
-   cd vega-plymouth-theme
-   ```
-
-2. Run the installation script
-   
-   ```bash
-   ./install.sh
-   ```
-
-3. Follow the on-screen instructions
-
-### Manual installation
-
-This example is using the small version; replace "small" with "medium" or "large" if wanted:
-
-1. Change into the directory containing the themes
-
-```bash
 cd vega-plymouth-theme
+./install.sh
 ```
 
-2. Copy the desired theme into the Plymouth folder
+Or [download the ZIP](https://github.com/B0redBanana/vega-plymouth-theme/archive/refs/heads/main.zip), extract it and run `install.sh` inside the folder.
+
+## Manual Installation
+
+Run these from the repository folder. Replace `vega-small` with the size you want.
+
+**1. Copy the theme**
 
 ```bash
-sudo cp -r vega-small /usr/share/plymouth/themes/
+sudo cp -r vega/vega-small /usr/share/plymouth/themes/
 ```
 
-3. Set the theme as your default:
+**2. Set as your default:**
 
-For *Arch Linux & Fedora*: 
+For *Arch Linux* & *Fedora*: 
 
 ```bash
 sudo plymouth-set-default-theme -R vega-small
 ```
 
-For *Debian & Ubuntu*: 
+For *Debian* & *Ubuntu*: 
 
 ```bash
 sudo update-alternatives --install /usr/share/plymouth/themes/default.plymouth default.plymouth /usr/share/plymouth/themes/vega-small/vega-small.plymouth 100
-
 sudo update-alternatives --config default.plymouth
-```
-
-4. Update your initramfs (use the one for your system):
-
-*Arch Linux*
-```bash 
-sudo mkinitcpio -P
-```
-*Debian / Ubuntu*
-```bash 
 sudo update-initramfs -u
 ```
-*Fedora*
-```bash 
-sudo dracut -f
-```
 
-## Compatibility & Testing
-
-The theme has currently been tested on:
+## Tested on
 
 - Linux Mint 22.3
 - Fedora 44
 - Manjaro 26.1
 
-Tested resolution:
+Tested resolutions:
 
 - 1920×1080
 
+## License
 
+Code and configuration are licensed under [GPL-3.0](LICENSE). Artwork terms are in [ASSET-LICENSE](ASSET-LICENSE).
 
-### This is my first actual GitHub project, so if anyone has tips and feedback and how to properly do things, please let me know :)
+### This is my first actual GitHub project, so if anyone has tips and feedback and how to properly do things, please let me know :) Feel free to [open an issue](https://github.com/B0redBanana/vega-plymouth-theme/issues).
