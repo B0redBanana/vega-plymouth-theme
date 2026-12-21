@@ -6,10 +6,9 @@
 </p>
 
 <p align="center">
-A simple Plymouth boot splash theme featuring <a href="https://steamcommunity.com/groups/VEGA-Gaming-Group">VEGA's</a> logo.
-<strong>Preview</strong><br>
+A simple Plymouth boot splash theme featuring <a href="https://steamcommunity.com/groups/VEGA-Gaming-Group">VEGA's</a> logo. <br>
 
-<img src="preview/logo.gif" alt="preview gif">
+<img src="preview/logo.gif" width="240" alt="preview gif">
 
 </p>
 
