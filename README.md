@@ -2,14 +2,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Maintained%3F-Yes-green?style=for-the-badge">
-  <img src="https://img.shields.io/github/issues/B0redBanana/vega-plymouth?color=violet&style=for-the-badge">
+  <img src="https://img.shields.io/github/issues/B0redBanana/vega-plymouth-theme?color=violet&style=for-the-badge">
 </p>
 
 <p align="center">
 A simple Plymouth boot splash theme featuring <a href="https://steamcommunity.com/groups/VEGA-Gaming-Group">VEGA's</a> logo.
 <strong>Preview</strong><br>
 
-<img src="https://github.com/B0redBanana/vega-plymouth/blob/8697b7d5202bf335ef6f1677ece687d5e6515028/preview/logo.gif" alt="preview gif">
+<img src="preview/logo.gif" alt="preview gif">
 
 </p>
 
