@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Maintained%3F-Yes-green?style=for-the-badge" alt="Maintained">
   <img src="https://img.shields.io/github/issues/B0redBanana/vega-plymouth-theme?color=violet&style=for-the-badge" alt="Issues">
-<img src="https://img.shields.io/github/license/B0redBanana/vega-plymouth-theme?style=for-the-badge" alt="License">
 <img src="https://img.shields.io/github/stars/B0redBanana/vega-plymouth-theme?style=for-the-badge" alt="Stars"><br>
 <a href="https://steamcommunity.com/groups/VEGA-Gaming-Group">
   <img src="https://img.shields.io/badge/Steam-VEGA-1b2838?style=for-the-badge&logo=steam" alt="VEGA Steam group">
